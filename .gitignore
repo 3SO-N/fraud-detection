@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# Data (raw datasets)
+data/
+
+# OS
+.DS_Store
+Thumbs.db
